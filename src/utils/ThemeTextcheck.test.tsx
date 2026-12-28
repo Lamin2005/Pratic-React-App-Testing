@@ -1,6 +1,6 @@
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import ThemeTextcheck from "./ThemeTextcheck";
+import ThemeTextcheck from "../components/ThemeTextcheck";
 import { screen } from "@testing-library/react";
 
 describe("text component", () => {

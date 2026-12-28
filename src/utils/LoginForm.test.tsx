@@ -1,6 +1,6 @@
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import LoginForm from "./LoginForm";
+import LoginForm from "../components/LoginForm";
 import { screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 
